@@ -1,0 +1,16 @@
+services:
+  compiler:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777,noexec,nosuid
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 512m
+    pids_limit: 64
+    environment:
+      UI_ORIGINS: http://localhost:5173,http://127.0.0.1:5173,http://localhost:4173,http://127.0.0.1:4173
+      PROVIDERS: ${PROVIDERS:-}
+      GEMINI_MANAGED_PAID_ONLY: ${GEMINI_MANAGED_PAID_ONLY:-false}

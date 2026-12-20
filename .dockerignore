@@ -1,0 +1,12 @@
+*
+!package*.json
+!api/
+!api/*.py
+!api/requirements.txt
+!api/render.ts
+!src/
+!src/model.ts
+!src/render.ts
+api/render.cjs
+api/__pycache__
+src/*.tsx

@@ -1,0 +1,60 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[a4paper, left=2cm, right=2cm, top=1.4cm, bottom=1.4cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+
+\pagestyle{empty}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlist[itemize]{itemsep=1pt, topsep=2pt, parsep=0pt, leftmargin=*}
+
+\newcommand{\header}[1]{%
+  \vspace{8pt}%
+  {\large\textsc{#1}}\\[-5pt]
+  \rule{\linewidth}{0.4pt}\par\vspace{3pt}}
+
+\begin{document}
+\begin{center}
+{\Huge \scshape Maya Bennett}\\[3pt]
+Product Designer\\[3pt]
+\href{mailto:maya@example.com}{maya@example.com} | \href{tel:+14155550142}{+1 415 555 0142} | San Francisco, CA\\[3pt]
+\textbf{\href{https://example.com/}{Portfolio}} | \textbf{\href{https://example.org/}{LinkedIn}}
+\end{center}
+\header{Summary}
+Product designer with five years of experience turning complex workflows into accessible, intuitive tools for growing teams.\par
+\header{Professional Experience}
+\textbf{Fieldstone Studio}\hfill San Francisco, CA\\
+Senior Product Designer\hfill Jun 2023 -- Present\par
+\begin{itemize}
+\item Redesigned the onboarding flow for a collaboration platform, increasing activation by 24\% across 12,000 new accounts.
+\item Built a shared Figma library of 80 accessible components with engineering, reducing design handoff time by 30\%.
+\item Conducted usability testing with 18 customers to simplify team permissions.
+\end{itemize}
+\vspace{4pt}
+\textbf{Northline Labs}\hfill Portland, OR\\
+Product Designer\hfill Aug 2020 -- May 2023\par
+\begin{itemize}
+\item Led user research and prototyping for a mobile scheduling tool used by 40 clinics.
+\item Partnered with engineers to refine appointment reminders, reducing missed bookings by 16\%.
+\end{itemize}
+\header{Education}
+\textbf{Westbridge University}\hfill Portland, OR\\
+BFA in Interaction Design\hfill Aug 2016 -- May 2020\par
+\header{Skills}
+\begin{tabular}{@{}p{3.8cm}p{12.7cm}@{}}
+\textbf{Design:} & User research, prototyping, design systems, accessibility \\
+\textbf{Tools:} & Figma, FigJam, Webflow, Adobe Illustrator \\
+\end{tabular}\par
+\header{Projects / Open-Source}
+\textbf{Wayfinder} | \href{https://example.org/map}{Link}\hfill {\sl Figma, Mapbox}\\
+Design Lead\par
+\begin{itemize}
+\item Designed an accessible route planner with a team of three volunteers.
+\end{itemize}
+\header{Honors \& Awards}
+\begin{itemize}
+\item Emerging Designer Award -- \textbf{Westbridge Design Guild} (2020)
+\end{itemize}
+\end{document}

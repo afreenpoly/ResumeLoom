@@ -1,0 +1,41 @@
+name: Verify
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci && npm run lint && npm test && npm run build
+      - run: |
+          pip install -r tests/requirements.txt
+          python -m playwright install --with-deps chromium
+          npm run preview -- --host 127.0.0.1 &
+          for i in {1..30}; do curl -fsS http://127.0.0.1:4173/ && break; sleep 1; done
+          python tests/browser.py
+  optional-api:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          npm ci && npm run renderer
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-latex-extra lmodern poppler-utils
+          pip install -r api/requirements.txt -r tests/requirements.txt
+          python -m unittest discover -s tests -v
+          docker compose up -d --build --wait

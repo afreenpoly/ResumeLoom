@@ -1,0 +1,352 @@
+{
+  "version": "1.2.0",
+  "aliases": {
+    "JavaScript": [
+      "JS",
+      "ECMAScript"
+    ],
+    "TypeScript": [
+      "TS"
+    ],
+    "React": [
+      "React.js",
+      "ReactJS"
+    ],
+    "Node.js": [
+      "NodeJS"
+    ],
+    "PostgreSQL": [
+      "Postgres"
+    ],
+    "Machine learning": [
+      "ML"
+    ],
+    "Bachelor's degree": [
+      "Bachelor",
+      "BSc",
+      "B.Tech",
+      "BA",
+      "B.S."
+    ],
+    "Master's degree": [
+      "MSc",
+      "M.Tech",
+      "MBA"
+    ],
+    "Customer relationship management": [
+      "CRM"
+    ],
+    "User research": [
+      "UX research"
+    ],
+    "A/B testing": [
+      "A/B tests",
+      "A/B test",
+      "split testing"
+    ],
+    "Search engine optimization": [
+      "SEO"
+    ],
+    "Adobe Analytics": [
+      "Adobe Analytics tracking"
+    ],
+    "Adobe Target": [
+      "Adobe Target activities"
+    ],
+    "Adobe Launch": [
+      "Adobe Data Collection",
+      "Adobe Experience Platform Launch"
+    ],
+    "Adobe Experience Platform Web SDK": [
+      "AEP Web SDK",
+      "Adobe Web SDK",
+      "Alloy.js",
+      "Web SDK"
+    ],
+    "Data layer design": [
+      "data layer",
+      "data layers"
+    ],
+    "Personalization": [
+      "personalized",
+      "personalisation",
+      "personalised"
+    ],
+    "Browser debugging": [
+      "browser debugging skills",
+      "browser developer tools",
+      "DevTools"
+    ],
+    "Analytics tagging": [
+      "analytics tagging standards",
+      "tag management",
+      "analytics tagging"
+    ],
+    "Technical documentation": [
+      "documentation",
+      "implementation guides"
+    ],
+    "Network troubleshooting": [
+      "network tracing",
+      "network requests"
+    ],
+    "ECID": [
+      "identity behavior"
+    ],
+    "Adobe Analytics implementation": [
+      "implemented Adobe Analytics",
+      "implement Adobe Analytics",
+      "configured Adobe Analytics",
+      "deployed Adobe Analytics"
+    ],
+    "Adobe Target debugging": [
+      "debugged Adobe Target",
+      "troubleshot Adobe Target",
+      "debug Adobe Target"
+    ],
+    "eVars": [
+      "eVar"
+    ],
+    "Processing rules": [
+      "processing rule"
+    ],
+    "Report suite mappings": [
+      "report suites"
+    ],
+    "Regression testing": [
+      "regression tests"
+    ],
+    "Analytics calls": [
+      "analytics requests"
+    ],
+    "Target delivery calls": [
+      "Target delivery"
+    ],
+    "Reporting": [
+      "reports"
+    ],
+    "Segmentation": [
+      "audience segments"
+    ]
+  },
+  "phrases": [
+    "React Native",
+    "Angular",
+    "Java",
+    "C++",
+    "C#",
+    "C",
+    "Python",
+    "SQL",
+    "Excel",
+    "Tableau",
+    "Figma",
+    "HTML",
+    "CSS",
+    "Git",
+    "AWS",
+    "Docker",
+    "REST APIs",
+    "prototyping",
+    "accessibility",
+    "design systems",
+    "usability testing",
+    "inventory management",
+    "supply chain",
+    "procurement",
+    "logistics",
+    "process improvement",
+    "vendor management",
+    "Lean Six Sigma",
+    "Salesforce",
+    "negotiation",
+    "lead generation",
+    "account management",
+    "forecasting",
+    "curriculum development",
+    "classroom management",
+    "lesson planning",
+    "assessment",
+    "teaching",
+    "data analysis",
+    "statistics",
+    "SPSS",
+    "literature review",
+    "experimental design",
+    "qualitative research",
+    "communication",
+    "leadership",
+    "project management",
+    "PMP",
+    "CPA",
+    "PhD",
+    "teaching license",
+    "RN",
+    "teamwork",
+    "Tealium iQ",
+    "Adobe Experience Cloud Debugger",
+    "Assurance",
+    "props",
+    "events",
+    "privacy",
+    "issue resolution",
+    "post-release validation",
+    "cross-browser testing",
+    "web application integration",
+    "Kubernetes",
+    "Jenkins",
+    "Spring Boot",
+    "MongoDB",
+    "Azure",
+    "Google Analytics",
+    "Power BI",
+    "Tableau Prep",
+    "Linux",
+    "Go",
+    "Rust",
+    "Snowflake",
+    "Selenium",
+    "Kafka",
+    "CI/CD",
+    "Agile",
+    "Scrum",
+    "GraphQL",
+    "Flask",
+    "Django",
+    "Redis",
+    "Next.js",
+    "Google Cloud",
+    "TensorFlow",
+    "PyTorch",
+    "SAP",
+    "digital marketing",
+    "financial reporting",
+    "stakeholder management"
+  ],
+  "roles": [
+    "engineer",
+    "developer",
+    "designer",
+    "analyst",
+    "manager",
+    "specialist",
+    "teacher",
+    "researcher",
+    "coordinator",
+    "consultant",
+    "associate",
+    "representative",
+    "scientist",
+    "nurse"
+  ],
+  "responsibilities": [
+    "build",
+    "design",
+    "manage",
+    "lead",
+    "develop",
+    "conduct",
+    "create",
+    "maintain",
+    "coordinate",
+    "analyse",
+    "analyze",
+    "teach",
+    "deliver",
+    "support",
+    "drive",
+    "collaborate",
+    "monitor",
+    "prepare",
+    "implement"
+  ],
+  "verbs": [
+    "built",
+    "reduced",
+    "created",
+    "led",
+    "owned",
+    "designed",
+    "tested",
+    "supported",
+    "assisted",
+    "wrote",
+    "coordinated",
+    "developed",
+    "conducted",
+    "managed",
+    "implemented",
+    "improved",
+    "delivered",
+    "published",
+    "negotiated",
+    "taught",
+    "launched",
+    "redesigned",
+    "partnered",
+    "analysed",
+    "analyzed",
+    "simplified",
+    "mentored",
+    "automated",
+    "resolved",
+    "maintained",
+    "validated",
+    "validate",
+    "configured",
+    "debugged",
+    "troubleshot",
+    "run",
+    "optimized"
+  ],
+  "weak": [
+    "responsible for",
+    "helped with",
+    "worked on",
+    "world-class",
+    "synergy",
+    "hardworking",
+    "go-getter",
+    "various",
+    "some tasks",
+    "results-driven"
+  ],
+  "questions": {
+    "billing": "How many invoices did a typical run process? What manual step did it replace?",
+    "A/B": "What change did you test? What did you measure?",
+    "research": "What did you investigate? How did you verify the finding?",
+    "team": "How large was your team? Which part did you own?",
+    "project": "Was this test data or live usage? What did you build yourself?",
+    "cost": "What did it cost before and after?",
+    "quality": "Which errors or failures changed? How do you know?",
+    "sales": "How many customers did you reach? What did they adopt?",
+    "delivery": "What did you ship? How did delivery time change?",
+    "default": "What did you own? What changed and how do you know?"
+  },
+  "templates": {
+    "goal": "Tested {action} to improve {outcome}.",
+    "result": "{action}, {outcome}.",
+    "method": "{action} using {method}."
+  },
+  "format": [
+    "Extraction",
+    "Reading order",
+    "Margins",
+    "Headings",
+    "Contact text"
+  ],
+  "weights": [
+    30,
+    20,
+    15,
+    15,
+    10,
+    5,
+    5
+  ],
+  "mix": [
+    0.8,
+    0.4,
+    0.6
+  ]
+}
