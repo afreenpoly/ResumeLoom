@@ -2,7 +2,7 @@
 
 ResumeLoom turns one master resume and a job posting into three editable resume drafts. It keeps a consistent A4 layout across drafts and exports a selectable-text PDF or LaTeX source. The standard workflow runs in your browser without a login, an AI key or a backend.
 
-[Example PDF](examples/Maya-Bennett.pdf) · [Example LaTeX](examples/Maya-Bennett.tex) · [Deployment](DEPLOYMENT.md) · [Engineering notes](ENGINEERING.md) · [Testing](VERIFICATION.md)
+[Live demo](https://resume-oitr.onrender.com/) · [Example PDF](examples/Maya-Bennett.pdf) · [Example LaTeX](examples/Maya-Bennett.tex) · [Deployment](DEPLOYMENT.md) · [Engineering notes](ENGINEERING.md) · [Testing](VERIFICATION.md)
 
 ## Quick start
 
